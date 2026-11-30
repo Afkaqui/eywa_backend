@@ -466,7 +466,7 @@ function landing(app) {
         <span class="text-xs font-semibold uppercase tracking-wider text-gray-500">Problemas</span>
         <h2 class="ey-reveal-blur text-3xl md:text-4xl text-green-800 tracking-tight">Conocemos los <b>problemas más comunes</b> de las cadenas de cacao y café</h2>
       </div>
-      <div class="ey-reveal-pop w-full h-64 md:h-80 rounded-3xl overflow-hidden"><img src="${FOTO.cafe}" alt="Caficultora cosechando en Rioja, San Martín" class="w-full h-full object-cover"></div>
+      <div class="ey-reveal-pop w-full h-64 md:h-80 rounded-3xl overflow-hidden"><img src="${FOTO.cafe}" alt="Caficultora cosechando en Rioja, San Martín" class="w-full h-full object-cover" style="object-position:center 22%"></div>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-6 w-full">
         ${problemas.map(([t, c, d]) => `<div class="ey-reveal flex flex-col items-center gap-2.5"><span class="w-14 h-14 rounded-2xl flex items-center justify-center ${c}">${ico(d)}</span><span class="text-sm text-gray-700">${t}</span></div>`).join('')}
       </div>
